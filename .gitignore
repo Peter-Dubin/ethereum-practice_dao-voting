@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+sc/lib/
+sc/out/
+sc/cache/
+
+# Build outputs
+web/.next/
+web/build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+sc/.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+sc/coverage/
+
+# Foundry
+sc/foundry.lock
